@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영화 정보 - 인터스텔라 · 기생충</title>
+<style>
+  :root { --bg:#0f1220; --card:#1a1f36; --text:#eef0f8; --muted:#9aa3c7; --accent:#f5b84b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif; background:var(--bg); color:var(--text); padding:32px 16px; }
+  h1 { text-align:center; margin:0 0 32px; }
+  .wrap { max-width:960px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px; }
+  .card { background:var(--card); border-radius:16px; padding:24px; box-shadow:0 8px 24px rgba(0,0,0,.35); }
+  .card h2 { margin:0; font-size:1.6rem; }
+  .en { color:var(--muted); margin:4px 0 16px; }
+  .badge { display:inline-block; background:var(--accent); color:#222; border-radius:999px; padding:2px 10px; font-size:.8rem; font-weight:bold; margin:0 6px 12px 0; }
+  dl { margin:0; display:grid; grid-template-columns:70px 1fr; gap:8px 12px; }
+  dt { color:var(--muted); }
+  dd { margin:0; }
+  p { line-height:1.7; margin:16px 0 0; }
+</style>
+</head>
+<body>
+<h1>🎬 영화 정보</h1>
+<div class="wrap">
+  <article class="card">
+    <h2>인터스텔라</h2>
+    <div class="en">Interstellar</div>
+    <span class="badge">SF</span><span class="badge">드라마</span><span class="badge">모험</span>
+    <dl>
+      <dt>개봉</dt><dd>2014년</dd>
+      <dt>감독</dt><dd>크리스토퍼 놀란</dd>
+      <dt>출연</dt><dd>매튜 매커너히, 앤 해서웨이, 제시카 차스테인, 마이클 케인</dd>
+      <dt>러닝타임</dt><dd>169분</dd>
+      <dt>음악</dt><dd>한스 짐머</dd>
+      <dt>수상</dt><dd>아카데미 시각효과상</dd>
+    </dl>
+    <p>식량난으로 멸망해 가는 지구를 떠나, 인류가 이주할 새로운 행성을 찾기 위해 웜홀을 통과하는 우주 비행사들의 여정을 그린 작품. 시간과 중력, 그리고 부녀의 사랑을 다룹니다.</p>
+  </article>
+
+  <article class="card">
+    <h2>기생충</h2>
+    <div class="en">Parasite</div>
+    <span class="badge">드라마</span><span class="badge">스릴러</span><span class="badge">블랙코미디</span>
+    <dl>
+      <dt>개봉</dt><dd>2019년</dd>
+      <dt>감독</dt><dd>봉준호</dd>
+      <dt>출연</dt><dd>송강호, 이선균, 조여정, 최우식, 박소담</dd>
+      <dt>러닝타임</dt><dd>132분</dd>
+      <dt>수상</dt><dd>칸 영화제 황금종려상, 아카데미 작품상·감독상·각본상·국제장편영화상</dd>
+    </dl>
+    <p>전원 백수인 기택 가족이 고액 과외 면접을 계기로 박 사장의 고급 저택에 하나둘 스며들면서 벌어지는 예측 불가한 사건을 통해 계층 간의 격차를 날카롭게 그린 작품.</p>
+  </article>
+</div>
+</body>
+</html>
