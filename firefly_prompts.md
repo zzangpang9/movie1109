@@ -31,50 +31,55 @@ Close-up of a therapist's hands holding a pen and filling in a skin consultation
 ```
 **뜻:** 테라피스트의 손이 상담지를 작성하는 클로즈업. 테이블 위 홍삼차와 화장품 병.
 
-## 컷 4 · 핵심 과정 (6~12초, 단계당 약 1.2초)
-**4-1 전신 스파 (홍삼 입욕)**
+## 컷 4 · 핵심 과정 (6~11초, 단계당 약 1초)
+> 컷 1~3과 톤을 맞추려면 **컷 1 이미지를 스타일 참조로 올린 뒤** 생성하세요.
+> 모든 프롬프트 끝에 공통 꼬리말을 붙입니다:
+> `warm amber lighting, wooden interior with hanji paper details, deep red and cream palette, luxury Korean spa, cinematic, photorealistic`
+
+**4-1 전신 스파 (홍삼 입욕 · 사포닌 거품)**
 ```
-Close-up of a luxury spa bathtub filled with warm amber water and fine creamy foam bubbles, slices of red ginseng root floating, steam rising, warm wood surroundings, soft light, cinematic, photorealistic
+Close-up of a wooden spa bathtub filled with warm amber water, fine creamy foam bubbles rising on the surface, thin slices of red ginseng root floating, soft steam, a folded cream towel on the tub edge, warm amber lighting, wooden interior with hanji paper details, deep red and cream palette, luxury Korean spa, cinematic, photorealistic
 ```
-**뜻:** 홍삼 조각이 떠 있는 욕조, 고운 거품과 김.
+**뜻:** 나무 욕조 위로 고운 거품이 올라오고 홍삼 조각이 떠 있는 장면. 사람은 넣지 않음.
 
 **4-2 바디 (홍삼 오일)**
 ```
-Close-up of a therapist's hands massaging deep red ginseng oil onto a woman's bare back, glossy oil texture, warm soft lighting, luxury Korean spa, photorealistic
+Close-up of a therapist's hands pouring deep red ginseng oil from a small glass bottle onto a woman's upper back draped with a cream towel, glossy oil texture glowing under soft light, warm amber lighting, wooden interior with hanji paper details, deep red and cream palette, luxury Korean spa, cinematic, photorealistic
 ```
-**뜻:** 등에 붉은 홍삼 오일을 바르며 마사지하는 손.
+**뜻:** 수건을 덮은 등 위로 붉은 홍삼 오일을 떨어뜨리는 손. 오일의 윤기를 강조.
 
-**4-3 풋**
+**4-3 풋 (족욕 장면과 겹치지 않게 '발 마사지'로 구분)**
 ```
-Close-up of a therapist's hands gently massaging a woman's feet wrapped in a warm cream towel, wooden spa interior, soft warm light, photorealistic
+Close-up of a therapist's hands massaging a woman's foot resting on a rolled cream towel on a wooden treatment bed, a small dish of red ginseng balm nearby, warm amber lighting, wooden interior with hanji paper details, deep red and cream palette, luxury Korean spa, cinematic, photorealistic
 ```
-**뜻:** 따뜻한 수건 위에서 발을 마사지하는 손.
+**뜻:** 베드 위 수건에 올린 발을 마사지하는 손, 옆에 홍삼 밤. 컷 1 족욕과 다르게 물 없이 촬영.
 
 **4-4 페이셜**
 ```
-Side-view close-up of a relaxed woman with eyes closed receiving a facial treatment, therapist's hands applying a rich cream, warm soft lighting, cream and red tones, premium Korean spa, photorealistic
+Side-view close-up of a relaxed woman lying with eyes closed, hair wrapped in a cream towel, therapist's hands gently applying a rich cream to her cheek, soft dewy skin, warm amber lighting, wooden interior with hanji paper details, deep red and cream palette, luxury Korean spa, cinematic, photorealistic
 ```
-**뜻:** 눈을 감은 손님에게 페이셜 크림을 바르는 측면 클로즈업.
+**뜻:** 수건으로 머리를 감싼 손님의 볼에 크림을 바르는 측면 클로즈업.
 
 **4-5 헤드스파**
 ```
-Top-down view of a woman lying at a head spa basin, gentle water stream flowing over her hair while a therapist massages her scalp, warm lighting, wooden interior, Korean head spa, photorealistic
+Top-down view of a woman lying at a wooden head spa basin, a gentle water stream cascading over her hair while a therapist's hands massage her scalp, soft mist, warm amber lighting, wooden interior with hanji paper details, deep red and cream palette, luxury Korean spa, cinematic, photorealistic
 ```
-**뜻:** 헤드스파 세면대에서 물줄기와 함께 두피를 마사지하는 장면.
+**뜻:** 위에서 내려다본 헤드스파. 물줄기와 두피 마사지.
 
-## 컷 5 · 홍삼차 (12~13.5초)
-**프롬프트**
+## 컷 5 · 홍삼차 (11~12.5초)
 ```
-Close-up of red ginseng tea being poured from a ceramic teapot into a celadon cup, steam rising, a dried red ginseng root on a wooden tray beside it, warm soft light, cozy luxury Korean spa lounge, photorealistic
+Close-up of red ginseng tea being poured from a ceramic teapot into a celadon cup on a wooden tray, rising steam, a dried red ginseng root and small Korean sweets beside the cup, a relaxed guest in a cream robe softly blurred in the background, warm amber lighting, wooden interior with hanji paper details, deep red and cream palette, luxury Korean spa lounge, cinematic, photorealistic
 ```
-**뜻:** 도자기 주전자에서 청자 찻잔으로 홍삼차를 따르고 김이 오름. 옆에 말린 홍삼 뿌리.
+**뜻:** 청자 찻잔에 홍삼차를 따르고 김이 오름. 옆에 홍삼 뿌리와 한과, 뒤에는 가운 입은 손님이 흐릿하게.
 
-## 컷 6 · 마무리 (13.5~15초)
-**프롬프트**
+## 컷 5-1 · 서울웰니스관광 100선 (12.5~14초)
+**AI 생성 금지.** 실제 상패 촬영본만 사용하세요. 선정 사실을 보여주는 장면이라 AI 이미지로 만들면 안 됩니다.
+
+## 컷 6 · 마무리 (14~15초)
 ```
-Elegant minimal spa reception wall in warm cream and wood, a single red ginseng root displayed on a small stand, soft spotlight, large empty space in the center for a logo, calm luxurious atmosphere, photorealistic
+Minimal spa reception wall in warm cream plaster and light wood, a single red ginseng root displayed on a small wooden stand to the side, soft spotlight, large clean empty space in the upper center for a logo, calm luxurious atmosphere, warm amber lighting, hanji paper details, deep red and cream palette, cinematic, photorealistic
 ```
-**뜻:** 크림색과 나무 톤의 리셉션 벽, 홍삼 뿌리 오브제. 로고를 넣을 빈 공간을 가운데에 남김.
+**뜻:** 크림색 벽과 나무 톤 리셉션. 로고 자리는 화면 위쪽 가운데에 비워 둠(아래 35%는 릴스 버튼에 가려지므로).
 
 ---
 
